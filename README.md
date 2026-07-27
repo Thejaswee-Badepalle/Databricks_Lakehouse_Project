@@ -76,17 +76,24 @@ Databricks_Lakehouse_Project
 
 ---
 
-## Getting Started
+## 🚀 Getting Started
+
+### Initial Setup (Run Once)
 
 1. Create a Databricks workspace.
-2. Create a Unity Catalog, schemas, and volume.
-3. Upload the source datasets.
-4. Run the notebooks in the following order:
-   - `init_lakehouse.ipynb`
-   - Bronze Layer
-   - Silver Layer
-   - Gold Layer
-5. Verify the generated Delta tables.
+2. Run `init_lakehouse.ipynb` to create the required Catalog, Schemas, and Volume.
+3. Upload the source datasets to the configured Volume.
 
----
+### Run the Data Pipeline
+
+Execute the pipeline notebooks in the following order:
+
+1. Bronze_Layer_Improved 
+2. Silver Orchestration
+3. Gold Orchestration
+
+### Verify the Results
+
+- Verify that the Delta tables are created successfully.
+- Validate the data in the Bronze, Silver, and Gold layers using Unity Catalog.
 
